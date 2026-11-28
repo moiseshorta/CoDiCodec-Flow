@@ -666,8 +666,9 @@ recomputed; at step 140k of a longer schedule LR jumps back up).
   `train.log` (phase 2), `diag.json` (§4.4), `study.py` (diagnostic + branch tool).
 * `weights/README.md`: short model card.
 * Git repository (unlike this zip): `weights/*.pt` and `weights/logs/*.log` are not
-  committed (GitHub's 100 MB file limit, `*.log` ignore rule); the checkpoints are
-  kept private.
+  committed (GitHub's 100 MB file limit, `*.log` ignore rule). Since 2026-11-28 the
+  checkpoints are on Hugging Face: `hexorcismos/CoDiCodec-Flow` (`ema.pt`, `last.pt`,
+  model card; CC BY-NC 4.0).
 
 ---
 

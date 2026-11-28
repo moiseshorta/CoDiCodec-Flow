@@ -1,6 +1,7 @@
 # CoDiCodec-Flow: Realtime audio generation model using Flow Matching DiT on CoDiCodec latents.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/moiseshorta/CoDiCodec-Flow/blob/main/colab/CoDiCodec_Flow.ipynb)
+[![Weights on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-weights-yellow)](https://huggingface.co/hexorcismos/CoDiCodec-Flow)
 
 > Author: Moisés Horta Valenzuela, [hexorcismos](http://hexorcismos.bandcamp.com)
 > 
@@ -71,7 +72,7 @@ codicodec-flow/
     realtime.py        live streaming generation
     server.py          stdio JSON backend for an external GUI
     smoke_test.py      end-to-end sanity check
-  weights/             model card + logs of the trained model (checkpoints not distributed)
+  weights/             model card + logs of the trained model (checkpoints on Hugging Face)
   AGENT_NOTES.md       every change vs. the original code, measurements, next steps
   requirements.txt
   README.md            (this file)
@@ -99,6 +100,10 @@ sudo apt install libportaudio2
 # Verify the model and codec work on your machine; prints the device it picked
 # (downloads the codec checkpoint on first run)
 python -m flow.smoke_test --with-codec
+
+# Pretrained weights (FSL10K + Suno songs, 140k steps): huggingface.co/hexorcismos/CoDiCodec-Flow
+hf download hexorcismos/CoDiCodec-Flow ema.pt --local-dir weights
+python cli.py realtime --ckpt weights/ema.pt
 ```
 
 ## CLI Interface

@@ -1,7 +1,7 @@
 # FlowDiT weights: FSL10K + Suno songs (teacher forcing)
 
 > The checkpoints are on Hugging Face: [hexorcismos/CoDiCodec-Flow](https://huggingface.co/hexorcismos/CoDiCodec-Flow)
-> (`hf download hexorcismos/CoDiCodec-Flow ema.pt --local-dir weights`). The raw
+> (`hf download hexorcismos/CoDiCodec-Flow config.json ema.pt --local-dir weights`). The raw
 > `logs/*.log` are not distributed; this card, `logs/diag.json` and `logs/study.py` are.
 
 | File | What | Use |

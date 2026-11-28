@@ -102,7 +102,7 @@ sudo apt install libportaudio2
 python -m flow.smoke_test --with-codec
 
 # Pretrained weights (FSL10K + Suno songs, 140k steps): huggingface.co/hexorcismos/CoDiCodec-Flow
-hf download hexorcismos/CoDiCodec-Flow ema.pt --local-dir weights
+hf download hexorcismos/CoDiCodec-Flow config.json ema.pt --local-dir weights
 python cli.py realtime --ckpt weights/ema.pt
 ```
 
